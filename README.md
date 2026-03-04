@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mohammad Jeelan 👋
 
-<!--
-**MohammadJeelan/MohammadJeelan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Food E-commerce App
+Multi-restaurant food delivery platform  
+Repo: https://github.com/MohammadJeelan/food-ecommerce-app
+
+### RN Associates
+CA firm professional website  
+Repo: https://github.com/MohammadJeelan/RN_ASSOCIATES
+
+### Grocery App
+Online grocery shopping platform  
+Repo: https://github.com/MohammadJeelan/Grocery-app
